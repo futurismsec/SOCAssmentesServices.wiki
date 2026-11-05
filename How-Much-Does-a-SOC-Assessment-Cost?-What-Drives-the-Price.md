@@ -1,6 +1,6 @@
-# # How Much Does a SOC Assessment Cost? What Drives the Price
+ # How Much Does a SOC Assessment Cost? What Drives the Price
 
-__** SOC assessment cost varies widely. Learn what affects pricing, how to compare quotes, and how to budget without surprises.**__
+_SOC assessment cost varies widely. Learn what affects pricing, how to compare quotes, and how to budget without surprises._
 
 "How much is it?" is usually the first question and the hardest one to answer in a single sentence. The honest reply is: it depends. But "it depends" isn't much help when you're building a budget, so let's break down what actually moves the number.
 
